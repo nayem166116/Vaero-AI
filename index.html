@@ -1,0 +1,727 @@
+
+<!DOCTYPE html><!-- Last Published: Wed May 13 2026 19:50:05 GMT+0000 (Coordinated Universal Time) --><html data-wf-domain="www.vaeroai.co" data-wf-page="685b819eff9131beb8ec947e" data-wf-site="685b819eff9131beb8ec9483" lang="en"><head><meta charset="utf-8"/><link href="https://cdn.prod.website-files.com" rel="preconnect" crossorigin="anonymous"/><title>Home | Vaero</title><meta content="Home | Vaero" property="og:title"/><meta content="https://cdn.prod.website-files.com/685b819eff9131beb8ec9483/6874c9aa00f201a6ebaed4af_OG%20image.png" property="og:image"/><meta content="Home | Vaero" name="twitter:title"/><meta content="width=device-width, initial-scale=1" name="viewport"/><link href="https://cdn.prod.website-files.com/685b819eff9131beb8ec9483/css/vaero-staging.webflow.shared.5efc67a50.min.css" rel="stylesheet" type="text/css" integrity="sha384-XvxnpQ/Sn4ttJbmf4pfhHXLOtRWkTuztUQ5LfnEQg0Jn0FMkUH1vXOp9nS10zB/n" crossorigin="anonymous"/><link href="https://cdn.prod.website-files.com/685b819eff9131beb8ec9483/css/vaero-staging.webflow.685b819eff9131beb8ec947e.f0a31f7d7.opt.min.css" rel="stylesheet" type="text/css" integrity="sha384-8KMffXdGog+5YWT1HFkoixHHLpXESAxl2nQO8Aeg5ql1DBAJ3D7+aPMiKba8WqkH" crossorigin="anonymous"/><script type="text/javascript">!function(o,c){var n=c.documentElement,t=" w-mod-";n.className+=t+"js",("ontouchstart"in o||o.DocumentTouch&&c instanceof DocumentTouch)&&(n.className+=t+"touch")}(window,document);</script><link href="https://cdn.prod.website-files.com/685b819eff9131beb8ec9483/6874c9926bec56d4cb6b5fb1_Favicon.png" rel="shortcut icon" type="image/x-icon"/><link href="https://cdn.prod.website-files.com/685b819eff9131beb8ec9483/6874c9995df9e80e3b9a529b_Webclip.png" rel="apple-touch-icon"/><link href="https://www.vaeroai.co" rel="canonical"/><style> 
+.text-gradient {
+ background: linear-gradient(120.84deg, #53B0DD 6.93%, #2333B4 86.13%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+  display: inline-block;       
+  background-repeat: no-repeat; 
+}
+.navbar-blur {
+    backdrop-filter: blur(8px);
+}
+
+.nav-section.hidden {
+  transform: translateY(-100%);
+}
+
+.w-nav-overlay {
+ top: 0;
+}
+
+.navbar {
+ z-index: 999px
+}
+
+</style><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css"/>
+<script src="https://unpkg.com/@rive-app/canvas"></script>
+
+<style>
+ul.custom-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+ul.custom-list li {
+  position: relative;
+  margin-bottom: 8px;
+  list-style: none;
+  padding-left: 24px
+}
+
+ul.custom-list li::before {
+  content: '';
+  position: absolute;
+  top: 3px;
+  left: 0;
+  width: 17px;
+  height: 17px;
+  background-color: rgba(9, 103, 211, 0.1);
+  border-radius: 50%;
+}
+
+ul.custom-list li::after {
+  content: '';
+  position: absolute;
+  top: calc((17px - 5px) / 2 + 3px);
+  left:   calc((17px - 5px) / 2);
+  width:  5px;
+  height: 5px;
+  background-color: rgba(9, 103, 211, 1);
+  border-radius: 50%;
+  transform: none;
+}
+
+.swiper-pagination-bullet{
+	width: 4px !important;
+  height: 4px !important;
+  background-color: rgba(255, 255, 255, 0.4) !important;
+  border-radius: 2px !important;
+}
+.swiper-pagination-bullet-active{
+	width: 14px !important;
+  height: 4px !important;
+  background-color: rgba(255, 255, 255, 1) !important;
+  border-radius: 2px !important;
+}
+
+.blog-card-img {
+  transition: transform 0.5s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.blog-card:hover .blog-card-img {
+  transform: scale(1.1);
+}
+
+.swiper-button-disabled {
+  color: #3E4755;
+  pointer-events: none;
+}
+
+.swiper-slide {
+  width: auto
+}
+
+.rive-container .w-embed {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  
+}
+
+.rive-animation {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.5s ease-in-out,
+}
+
+.rive-container .rive-animation canvas {
+  object-fit: cover; 
+}
+
+.animation-logo.desktop {
+  display: none !important;
+}
+.animation-logo.mobile {
+  display: inline-flex !important;
+}
+
+@media (min-width: 768px) {
+  .animation-logo.desktop {
+    display: inline-flex !important;
+  }
+  .animation-logo.mobile {
+    display: none !important;
+  }
+}
+
+.testimonial-card {
+background: linear-gradient(179.99deg, #FFFFFF 53.28%, rgba(9, 103, 211, 0.1) 657.22%) !important;
+
+}
+
+</style></head><body><div class="global-styles w-embed w-script"><style>
+html { opacity: 0; transition: opacity 0s ease-out; }
+html.webflow-loaded { opacity: 1; }
+</style>
+<script>
+var Webflow = Webflow || [];
+Webflow.push(function() { $('html').addClass('webflow-loaded') });
+</script>
+
+<style>
+
+/* Make text look crisper and more legible in all browsers */
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Focus state style for keyboard navigation for the focusable elements */
+*[tabindex]:focus-visible,
+  input[type="file"]:focus-visible {
+   outline: 0.125rem solid #4d65ff;
+   outline-offset: 0.125rem;
+}
+
+/* Get rid of top margin on first element in any rich text element */
+.w-richtext > :not(div):first-child, .w-richtext > div:first-child > :first-child {
+  margin-top: 0 !important;
+}
+
+/* Get rid of bottom margin on last element in any rich text element */
+.w-richtext>:last-child, .w-richtext ol li:last-child, .w-richtext ul li:last-child {
+	margin-bottom: 0 !important;
+}
+
+/* Create a class of .div-square which maintains a 1:1 dimension of a div */
+.div-square::after {
+	content: "";
+	display: block;
+	padding-bottom: 100%;
+}
+
+/* Make sure containers never lose their center alignment */
+.container-medium,.container-small, .container-large {
+	margin-right: auto !important;
+  margin-left: auto !important;
+}
+
+/* 
+Make the following elements inherit typography styles from the parent and not have hardcoded values. 
+Important: You will not be able to style for example "All Links" in Designer with this CSS applied.
+Uncomment this CSS to use it in the project. Leave this message for future hand-off.
+*/
+/*
+a,
+.w-input,
+.w-select,
+.w-tab-link,
+.w-nav-link,
+.w-dropdown-btn,
+.w-dropdown-toggle,
+.w-dropdown-link {
+  color: inherit;
+  text-decoration: inherit;
+  font-size: inherit;
+}
+*/
+
+/* Apply "..." after 3 lines of text */
+.text-style-3lines {
+	display: -webkit-box;
+	overflow: hidden;
+	-webkit-line-clamp: 3;
+	-webkit-box-orient: vertical;
+}
+
+/* Apply "..." after 2 lines of text */
+.text-style-2lines {
+	display: -webkit-box;
+	overflow: hidden;
+	-webkit-line-clamp: 2;
+	-webkit-box-orient: vertical;
+}
+
+/* Adds inline flex display */
+.display-inlineflex {
+  display: inline-flex;
+}
+
+/* These classes are never overwritten */
+.hide {
+  display: none !important;
+}
+
+a {
+	color: inherit;
+}
+
+@media screen and (max-width: 991px) {
+  .hide, .hide-tablet {
+    display: none !important;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .hide-mobile-landscape{
+    display: none !important;
+  }
+}
+
+@media screen and (max-width: 479px) {
+  .hide-mobile{
+    display: none !important;
+  }
+}
+
+</style></div><header class="nav-section"><div class="container-large"><div data-w-id="2ac3adc9-daca-1648-6c79-96a969fb2229" data-animation="default" data-collapse="medium" data-duration="0" data-easing="ease-in-out" data-easing2="ease-in-out" role="banner" class="navbar navbar-blur w-nav"><div class="nav-wrapper"><a href="/" aria-current="page" class="brand-wrapper w-nav-brand w--current"><img src="https://cdn.prod.website-files.com/685b819eff9131beb8ec9483/685bf559b5ec9d247acbbce9_vaero-logo.svg" loading="lazy" alt="" class="image"/></a><nav role="navigation" class="navigation-wrapper w-nav-menu"><div class="navigation"><a href="/" aria-current="page" class="nav-link w-nav-link w--current">Home</a><a href="#features" class="nav-link w-nav-link">Features</a><div class="hide-desktop show-tablet max-width-full-mobile-landscape"><a data-wf--button--variant="base" href="#" class="button w-button">Get a demo</a></div></div><div class="hide-tablet"><a data-wf--button--variant="base" href="/contact" class="button w-button">Get a demo</a></div></nav><div class="menu-button w-nav-button"><div class="menu-icon open w-embed"><svg width="18" height="14" viewBox="0 0 18 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0.5 2V0.5H17.5V2H0.5ZM0.5 13.5V12H17.5V13.5H0.5ZM0.5 7.75V6.25H17.5V7.75H0.5Z" fill="#1C1B1F"/>
+</svg></div><div class="menu-icon close w-embed"><svg width="24" height="25" viewBox="0 0 24 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+<mask id="mask0_410_2870" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="25">
+<rect y="0.25" width="24" height="24" fill="#D9D9D9"/>
+</mask>
+<g mask="url(#mask0_410_2870)">
+<path d="M6.39994 18.9038L5.34619 17.85L10.9462 12.25L5.34619 6.65L6.39994 5.59625L11.9999 11.1962L17.5999 5.59625L18.6537 6.65L13.0537 12.25L18.6537 17.85L17.5999 18.9038L11.9999 13.3037L6.39994 18.9038Z" fill="#1C1B1F"/>
+</g>
+</svg></div></div></div></div></div></header><main class="page-wrapper"><section class="section-main sp-136-188 is-mobile-64-82 relative"><img src="https://cdn.prod.website-files.com/685b819eff9131beb8ec9483/685e58140794f09210ab6fe6_bg-elipse.svg" loading="lazy" alt="" class="bg-elipse"/><div class="container-large z-index-1"><div class="flexbox h-between-center gap-24 is-tablet-direction-wrap-up is-tablet-gap-64 is-mobile-gap-24"><div class="max-width-542"><h1>Foundation models for your brand voice</h1><div class="spacer-16"></div><p class="text-size-18 text-color-grey">Vaero&#x27;s models generate publish-ready articles that match your brand voice, structure, and tone. Make your articles sound human.</p><div class="spacer-40"></div><div class="flexbox h-left-center gap-16"><a data-wf--button--variant="base" href="/contact" class="button w-button">Book a call</a><a data-wf--button--variant="outlined" href="#features" class="button w-variant-e04a4c19-a909-0b26-64a2-c2722fb8dcca w-button">Learn more</a></div></div><div class="animation-container"><div class="animation-wrapper first"><div class="animation-logo desktop w-embed"><svg width="100%" height="100%" viewBox="0 0 50 51" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_345_585)">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M11.2902 0.108307H38.7097C44.9193 0.108307 50 5.21251 50 11.4508V38.7658C50 45.0042 44.9193 50.1084 38.7097 50.1084H11.2902C5.08066 50.1084 0 45.0042 0 38.7658V11.4508C0 5.21251 5.08066 0.108307 11.2902 0.108307Z" fill="white"/>
+<path d="M40.2375 21.8652C40.538 20.9582 40.6913 20.0084 40.6914 19.0525C40.6913 17.4706 40.2719 15.9173 39.4763 14.5522C37.8776 11.7565 34.912 10.0305 31.7023 10.0305C31.0709 10.0305 30.4384 10.0975 29.8211 10.2306C28.9895 9.28932 27.9687 8.5358 26.8261 8.01976C25.6834 7.50372 24.4449 7.23689 23.1921 7.23685H23.1358C23.1301 7.23704 23.1213 7.23704 23.1147 7.23704C19.2273 7.23704 15.78 9.75706 14.5849 13.4722C12.0823 13.9862 9.92197 15.5629 8.65889 17.792C7.86574 19.1653 7.44777 20.7248 7.44727 22.3125C7.44758 24.5439 8.27209 26.6958 9.76113 28.3514C9.46055 29.2584 9.30726 30.2082 9.30713 31.1642C9.30726 32.746 9.72664 34.2993 10.5222 35.6644C12.1207 38.4609 15.0866 40.186 18.2966 40.186C18.9286 40.186 19.5588 40.1189 20.1768 39.9858C21.0085 40.9271 22.0294 41.6806 23.1721 42.1967C24.3148 42.7128 25.5535 42.9796 26.8063 42.9797H26.8626L26.8855 42.9796C30.775 42.9796 34.2213 40.4596 35.4164 36.7411C37.9189 36.2268 40.0793 34.6502 41.3424 32.421C42.1347 31.049 42.5519 29.4909 42.5517 27.9046C42.5514 25.6733 41.7269 23.5214 40.2379 21.8657L40.2375 21.8652ZM26.8649 40.6429H26.8558C25.2994 40.6425 23.7924 40.094 22.5969 39.0928C22.6679 39.0544 22.738 39.0145 22.8073 38.973L29.8913 34.8622C30.0681 34.7611 30.2151 34.6148 30.3173 34.4382C30.4196 34.2615 30.4735 34.0608 30.4735 33.8565V23.8163L33.4678 25.5532C33.4996 25.5692 33.5215 25.6002 33.526 25.6357V33.9448C33.5219 37.6389 30.5423 40.6356 26.8649 40.6429ZM12.5398 34.4965C11.9547 33.4801 11.6465 32.3267 11.6461 31.1525C11.6461 30.7695 11.6794 30.3856 11.7442 30.0083C11.7969 30.0399 11.8888 30.0963 11.9547 30.1343L19.0387 34.2452C19.2153 34.3486 19.4162 34.4031 19.6206 34.403C19.8251 34.403 20.0259 34.3485 20.2025 34.245L28.8513 29.228V32.7018C28.8522 32.7196 28.8488 32.7372 28.8414 32.7533C28.8339 32.7694 28.8226 32.7834 28.8085 32.7941L21.6474 36.9479C20.634 37.5337 19.4855 37.8423 18.3163 37.8426C17.146 37.8424 15.9963 37.5332 14.9824 36.9458C13.9686 36.3585 13.1263 35.5137 12.5399 34.4961L12.5398 34.4965ZM10.6763 18.96C11.4543 17.6023 12.6828 16.5628 14.1468 16.0233C14.1468 16.0846 14.1433 16.1931 14.1433 16.2685V24.4901L14.1432 24.497C14.1432 24.7011 14.197 24.9016 14.2991 25.0781C14.4013 25.2546 14.5481 25.4008 14.7246 25.5018L23.3734 30.5181L20.3792 32.255C20.3644 32.2648 20.3475 32.2708 20.3299 32.2724C20.3122 32.274 20.2945 32.2712 20.2782 32.2642L13.1164 28.1068C12.1039 27.5176 11.2634 26.6714 10.679 25.653C10.0947 24.6347 9.78698 23.4799 9.78682 22.3044C9.7873 21.1307 10.0941 19.9777 10.6767 18.9603L10.6763 18.96ZM35.2766 24.7113L26.6278 19.6943L29.6221 17.9581C29.6368 17.9483 29.6538 17.9423 29.6714 17.9407C29.689 17.9391 29.7068 17.9419 29.723 17.9488L36.8849 22.1027C38.9463 23.2991 40.2181 25.5115 40.2181 27.904C40.2181 30.7103 38.475 33.2214 35.8542 34.1906V25.7231C35.8546 25.7199 35.8546 25.7167 35.8546 25.7136C35.8546 25.2997 35.6338 24.9171 35.2766 24.7113ZM38.2568 20.2051C38.2042 20.1727 38.1123 20.117 38.0464 20.079L30.9624 15.9681C30.7858 15.8647 30.585 15.8102 30.3806 15.8101C30.1763 15.8101 29.9753 15.8648 29.7988 15.9681L21.15 20.9851V17.5113L21.1499 17.5053C21.1499 17.4885 21.1538 17.472 21.1612 17.457C21.1687 17.442 21.1795 17.429 21.1929 17.419L28.354 13.2687C29.367 12.682 30.5156 12.3731 31.6849 12.373C35.3669 12.373 38.3529 15.3729 38.3529 19.072C38.3527 19.4516 38.3206 19.8305 38.2568 20.2047V20.2051ZM19.5222 26.3967L16.5272 24.6598C16.5115 24.6519 16.498 24.6403 16.4878 24.6259C16.4777 24.6115 16.4712 24.5948 16.469 24.5774V16.2683C16.4706 12.5711 19.4566 9.5738 23.1371 9.5738C24.6959 9.57415 26.2054 10.1227 27.4036 11.1243C27.3327 11.1629 27.2625 11.2028 27.1932 11.2442L20.1092 15.3549C19.9324 15.456 19.7855 15.6022 19.6832 15.7788C19.581 15.9554 19.5271 16.1561 19.5271 16.3604V16.367L19.5222 26.3967ZM21.1486 22.8736L25.0007 20.6385L28.8526 22.8721V27.341L25.0007 29.5746L21.1486 27.341V22.8736Z" fill="black"/>
+</g>
+<defs>
+<clipPath id="clip0_345_585">
+<rect width="50" height="50" fill="white" transform="translate(0 0.108307)"/>
+</clipPath>
+</defs>
+</svg></div><div class="animation-content"><div class="div-block"><div class="animation-header"><div class="animation-logo mobile w-embed"><svg width="100%" height="100%" viewBox="0 0 50 51" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_345_585)">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M11.2902 0.108307H38.7097C44.9193 0.108307 50 5.21251 50 11.4508V38.7658C50 45.0042 44.9193 50.1084 38.7097 50.1084H11.2902C5.08066 50.1084 0 45.0042 0 38.7658V11.4508C0 5.21251 5.08066 0.108307 11.2902 0.108307Z" fill="white"/>
+<path d="M40.2375 21.8652C40.538 20.9582 40.6913 20.0084 40.6914 19.0525C40.6913 17.4706 40.2719 15.9173 39.4763 14.5522C37.8776 11.7565 34.912 10.0305 31.7023 10.0305C31.0709 10.0305 30.4384 10.0975 29.8211 10.2306C28.9895 9.28932 27.9687 8.5358 26.8261 8.01976C25.6834 7.50372 24.4449 7.23689 23.1921 7.23685H23.1358C23.1301 7.23704 23.1213 7.23704 23.1147 7.23704C19.2273 7.23704 15.78 9.75706 14.5849 13.4722C12.0823 13.9862 9.92197 15.5629 8.65889 17.792C7.86574 19.1653 7.44777 20.7248 7.44727 22.3125C7.44758 24.5439 8.27209 26.6958 9.76113 28.3514C9.46055 29.2584 9.30726 30.2082 9.30713 31.1642C9.30726 32.746 9.72664 34.2993 10.5222 35.6644C12.1207 38.4609 15.0866 40.186 18.2966 40.186C18.9286 40.186 19.5588 40.1189 20.1768 39.9858C21.0085 40.9271 22.0294 41.6806 23.1721 42.1967C24.3148 42.7128 25.5535 42.9796 26.8063 42.9797H26.8626L26.8855 42.9796C30.775 42.9796 34.2213 40.4596 35.4164 36.7411C37.9189 36.2268 40.0793 34.6502 41.3424 32.421C42.1347 31.049 42.5519 29.4909 42.5517 27.9046C42.5514 25.6733 41.7269 23.5214 40.2379 21.8657L40.2375 21.8652ZM26.8649 40.6429H26.8558C25.2994 40.6425 23.7924 40.094 22.5969 39.0928C22.6679 39.0544 22.738 39.0145 22.8073 38.973L29.8913 34.8622C30.0681 34.7611 30.2151 34.6148 30.3173 34.4382C30.4196 34.2615 30.4735 34.0608 30.4735 33.8565V23.8163L33.4678 25.5532C33.4996 25.5692 33.5215 25.6002 33.526 25.6357V33.9448C33.5219 37.6389 30.5423 40.6356 26.8649 40.6429ZM12.5398 34.4965C11.9547 33.4801 11.6465 32.3267 11.6461 31.1525C11.6461 30.7695 11.6794 30.3856 11.7442 30.0083C11.7969 30.0399 11.8888 30.0963 11.9547 30.1343L19.0387 34.2452C19.2153 34.3486 19.4162 34.4031 19.6206 34.403C19.8251 34.403 20.0259 34.3485 20.2025 34.245L28.8513 29.228V32.7018C28.8522 32.7196 28.8488 32.7372 28.8414 32.7533C28.8339 32.7694 28.8226 32.7834 28.8085 32.7941L21.6474 36.9479C20.634 37.5337 19.4855 37.8423 18.3163 37.8426C17.146 37.8424 15.9963 37.5332 14.9824 36.9458C13.9686 36.3585 13.1263 35.5137 12.5399 34.4961L12.5398 34.4965ZM10.6763 18.96C11.4543 17.6023 12.6828 16.5628 14.1468 16.0233C14.1468 16.0846 14.1433 16.1931 14.1433 16.2685V24.4901L14.1432 24.497C14.1432 24.7011 14.197 24.9016 14.2991 25.0781C14.4013 25.2546 14.5481 25.4008 14.7246 25.5018L23.3734 30.5181L20.3792 32.255C20.3644 32.2648 20.3475 32.2708 20.3299 32.2724C20.3122 32.274 20.2945 32.2712 20.2782 32.2642L13.1164 28.1068C12.1039 27.5176 11.2634 26.6714 10.679 25.653C10.0947 24.6347 9.78698 23.4799 9.78682 22.3044C9.7873 21.1307 10.0941 19.9777 10.6767 18.9603L10.6763 18.96ZM35.2766 24.7113L26.6278 19.6943L29.6221 17.9581C29.6368 17.9483 29.6538 17.9423 29.6714 17.9407C29.689 17.9391 29.7068 17.9419 29.723 17.9488L36.8849 22.1027C38.9463 23.2991 40.2181 25.5115 40.2181 27.904C40.2181 30.7103 38.475 33.2214 35.8542 34.1906V25.7231C35.8546 25.7199 35.8546 25.7167 35.8546 25.7136C35.8546 25.2997 35.6338 24.9171 35.2766 24.7113ZM38.2568 20.2051C38.2042 20.1727 38.1123 20.117 38.0464 20.079L30.9624 15.9681C30.7858 15.8647 30.585 15.8102 30.3806 15.8101C30.1763 15.8101 29.9753 15.8648 29.7988 15.9681L21.15 20.9851V17.5113L21.1499 17.5053C21.1499 17.4885 21.1538 17.472 21.1612 17.457C21.1687 17.442 21.1795 17.429 21.1929 17.419L28.354 13.2687C29.367 12.682 30.5156 12.3731 31.6849 12.373C35.3669 12.373 38.3529 15.3729 38.3529 19.072C38.3527 19.4516 38.3206 19.8305 38.2568 20.2047V20.2051ZM19.5222 26.3967L16.5272 24.6598C16.5115 24.6519 16.498 24.6403 16.4878 24.6259C16.4777 24.6115 16.4712 24.5948 16.469 24.5774V16.2683C16.4706 12.5711 19.4566 9.5738 23.1371 9.5738C24.6959 9.57415 26.2054 10.1227 27.4036 11.1243C27.3327 11.1629 27.2625 11.2028 27.1932 11.2442L20.1092 15.3549C19.9324 15.456 19.7855 15.6022 19.6832 15.7788C19.581 15.9554 19.5271 16.1561 19.5271 16.3604V16.367L19.5222 26.3967ZM21.1486 22.8736L25.0007 20.6385L28.8526 22.8721V27.341L25.0007 29.5746L21.1486 27.341V22.8736Z" fill="black"/>
+</g>
+<defs>
+<clipPath id="clip0_345_585">
+<rect width="50" height="50" fill="white" transform="translate(0 0.108307)"/>
+</clipPath>
+</defs>
+</svg></div><div class="animation-title">ChatGPT</div></div><div class="spacer-20 is-mobile-16"></div><p class="animation-text">The Pumpkin Spice Latte is a quintessential fall favorite that blends seasonal flavors into a comforting cup.</p><p class="animation-text last">Its rich blend of espresso, steamed milk, and a signature pumpkin spice syrup creates a warm, inviting aroma that immediately evokes the coziness of autumn.</p></div><div class="animation-btn w-embed"><canvas style="height:100%;width:100%"></canvas></div></div></div><div class="animation-wrapper second"><div class="animation-logo desktop w-embed"><svg width="100%" height="100%" viewBox="0 0 50 51" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M19.2672 41.2939L23.4551 28.3602L16.4362 29.1664L29.2011 14.3529L26.8507 21.7898L34.5001 20.8768C35.7173 20.7315 36.4881 22.167 35.7086 23.1276L20.4381 41.9491C19.9597 42.5388 19.0322 42.0198 19.2672 41.2939Z" fill="#FFA600"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M29.2234 11.173L15.0758 27.6678C14.8655 27.913 15.0617 28.2926 15.3797 28.2561L24.9067 27.1617L20.7744 39.9235L34.9306 22.4756C35.1316 22.2278 34.9328 21.8576 34.6188 21.8951L25.399 22.9955L29.2234 11.173ZM28.7704 8.57939C29.9808 7.16821 32.2246 8.46423 31.6495 10.2423L28.3041 20.5841L34.3833 19.8585C36.5037 19.6054 37.8463 22.1062 36.4885 23.7797L21.218 42.6011C20.0295 44.066 17.7253 42.7768 18.3092 40.9736L22.0053 29.5586L15.6066 30.2936C13.4586 30.5403 12.1336 27.9764 13.5536 26.3209L28.7704 8.57939Z" fill="#0967D3"/>
+</svg></div><div class="animation-content"><div><div class="animation-header"><div class="animation-logo mobile w-embed"><svg width="100%" height="100%" viewBox="0 0 50 51" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M19.2672 41.2939L23.4551 28.3602L16.4362 29.1664L29.2011 14.3529L26.8507 21.7898L34.5001 20.8768C35.7173 20.7315 36.4881 22.167 35.7086 23.1276L20.4381 41.9491C19.9597 42.5388 19.0322 42.0198 19.2672 41.2939Z" fill="#FFA600"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M29.2234 11.173L15.0758 27.6678C14.8655 27.913 15.0617 28.2926 15.3797 28.2561L24.9067 27.1617L20.7744 39.9235L34.9306 22.4756C35.1316 22.2278 34.9328 21.8576 34.6188 21.8951L25.399 22.9955L29.2234 11.173ZM28.7704 8.57939C29.9808 7.16821 32.2246 8.46423 31.6495 10.2423L28.3041 20.5841L34.3833 19.8585C36.5037 19.6054 37.8463 22.1062 36.4885 23.7797L21.218 42.6011C20.0295 44.066 17.7253 42.7768 18.3092 40.9736L22.0053 29.5586L15.6066 30.2936C13.4586 30.5403 12.1336 27.9764 13.5536 26.3209L28.7704 8.57939Z" fill="#0967D3"/>
+</svg></div><div class="animation-title">Style Applied with Vaero</div></div><div class="spacer-20 is-mobile-16"></div><p class="animation-text mobile">It’s officially PSL season! This classic fall beverage combines delicious autumnal flavors.</p><p class="animation-text mobile last">A smooth combination of espresso, steamed milk and special pumpkin spice sauce will fill your nose with cozy scents on a chilly and gloomy day.</p></div><div class="animation-btn w-embed"><canvas style="height:100%;width:100%"></canvas></div></div></div></div></div></div></section><section class="section-main sp-48-64 overflow-hidden"><div class="container-large"><div class="text-size-16 text-align-center text-color-grey">Trusted by leading companies</div><div class="spacer-40"></div><div class="w-layout-blockcontainer container w-container"><img src="https://cdn.prod.website-files.com/685b819eff9131beb8ec9483/68d20ac855bfe3b970d8b81c_Britannia_Industries_logo.svg.png" loading="lazy" width="Auto" sizes="(max-width: 767px) 100vw, (max-width: 991px) 728px, 940px" alt="" srcset="https://cdn.prod.website-files.com/685b819eff9131beb8ec9483/68d20ac855bfe3b970d8b81c_Britannia_Industries_logo.svg-p-500.png 500w, https://cdn.prod.website-files.com/685b819eff9131beb8ec9483/68d20ac855bfe3b970d8b81c_Britannia_Industries_logo.svg-p-800.png 800w, https://cdn.prod.website-files.com/685b819eff9131beb8ec9483/68d20ac855bfe3b970d8b81c_Britannia_Industries_logo.svg-p-1080.png 1080w, https://cdn.prod.website-files.com/685b819eff9131beb8ec9483/68d20ac855bfe3b970d8b81c_Britannia_Industries_logo.svg.png 1200w" class="image-2"/><img src="https://cdn.prod.website-files.com/685b819eff9131beb8ec9483/68d20c0cb8216a25ead6b908_berkeley_cropped.png" loading="lazy" width="Auto" sizes="(max-width: 767px) 100vw, (max-width: 991px) 728px, 940px" alt="" srcset="https://cdn.prod.website-files.com/685b819eff9131beb8ec9483/68d20c0cb8216a25ead6b908_berkeley_cropped-p-500.png 500w, https://cdn.prod.website-files.com/685b819eff9131beb8ec9483/68d20c0cb8216a25ead6b908_berkeley_cropped-p-800.png 800w, https://cdn.prod.website-files.com/685b819eff9131beb8ec9483/68d20c0cb8216a25ead6b908_berkeley_cropped-p-1080.png 1080w, https://cdn.prod.website-files.com/685b819eff9131beb8ec9483/68d20c0cb8216a25ead6b908_berkeley_cropped.png 3568w" class="image-3"/><img src="https://cdn.prod.website-files.com/685b819eff9131beb8ec9483/68d20902a6a64831d8bd20ba_Wecp.png" loading="lazy" width="Auto" alt="" class="image-4"/></div><div class="w-layout-blockcontainer container w-container"><img src="https://cdn.prod.website-files.com/685b819eff9131beb8ec9483/68d2090235139974b924d539_LextText.png" loading="lazy" width="Auto" alt="" class="image-2"/><img src="https://cdn.prod.website-files.com/685b819eff9131beb8ec9483/68d2090263d11a46e7f3c7da_Nuggt_transparent.png" loading="lazy" width="Auto" alt="" class="image-3"/><img src="https://cdn.prod.website-files.com/685b819eff9131beb8ec9483/68d20902dddc058f5abbbe76_Spottable.png" loading="lazy" width="Auto" alt="" class="image-4"/></div><div class="spacer-40"></div><div class="flexbox h-center-center gap-24"><div class="flexbox h-left-center gap-8"></div><div class="flexbox h-left-center gap-8"></div></div></div></section><section id="features" class="section-main sp-64-280 is-tablet-64-64"><div class="container-large"><div class="flexbox h-between-top gap-24"><div class="max-width-536 max-width-full-tablet"><div class="step"><h2><span class="text-color-blue">10x better brand voice</span> because of custom training</h2><div class="spacer-16"></div><p class="text-size-18 text-color-grey">We custom train an AI model to sound just like you. Our competitors don&#x27;t train new models. They just prompt standard AI models, which sounds generic. </p><div class="spacer-32"></div><ul role="list" class="custom-list"><li class="custom-list-item"><span class="text-weight-semibold">Dedicated Model Training</span><br/><span class="text-color-grey">We create a unique model specifically for your brand voice</span></li><li class="custom-list-item"><span class="text-weight-semibold">GPU Cluster Processing</span><br/><span class="text-color-grey">Hours of intensive training on our specialized infrastructure</span></li><li class="custom-list-item"><span class="text-weight-semibold">Authentic Output</span><br/><span class="text-color-grey">Results that truly sound like you, not standard AI</span></li></ul></div><div class="rive-container-tablet"><div class="spacer-64"></div><div class="w-embed"><div class="rive-animation-tablet"
+     data-rive-url="https://cdn.prod.website-files.com/685b819eff9131beb8ec9483/6870b39d319e73d227fcd114_f1%20mobile.riv"
+     data-rive-artboard="Feature 1 mobile"
+     data-rive-state-machine="State Machine 1">
+  <canvas style="width:100%;height:100%;" width="1160" height="720"></canvas>
+</div></div></div><div class="spacer-400 is-tablet-64"></div><div class="step"><h2><span class="text-color-blue">Latest AI models</span></h2><div class="spacer-16"></div><p class="text-size-18 text-color-grey">Uses best-in-class models from OpenAI, Anthropic, and Gemini combined with custom brand voice AI</p><div class="spacer-32"></div><ul role="list" class="custom-list"><li class="custom-list-item"><strong>No Hallucinations</strong><br/><span class="text-color-grey">Content is grounded in AI web search results</span></li><li class="custom-list-item"><span class="text-weight-semibold">Best AI for Every Task</span><br/><span class="text-color-grey">Combination of models provides best end product</span></li><li class="custom-list-item"><span class="text-weight-semibold">Easy Integration</span><br/><span class="text-color-grey">Use your existing AI tools</span></li></ul></div><div class="rive-container-tablet"><div class="spacer-64"></div><div class="w-embed"><div class="rive-animation-tablet"
+     data-rive-url="https://cdn.prod.website-files.com/685b819eff9131beb8ec9483/6870b39da2c6d2e0c20456e6_f2%20mobile.riv"
+     data-rive-artboard="Feature 2 mobile"
+     data-rive-state-machine="State Machine 1">
+  <canvas style="width:100%;height:100%; border: 1px solid #EDEEF1; border-radius: 12px;" width="1160" height="720"></canvas>
+</div></div></div><div class="spacer-400 is-tablet-64"></div><div class="step"><h2><span class="text-color-blue">Proven quality</span></h2><div class="spacer-16"></div><p class="text-size-18 text-color-grey">Metrics are included with every piece of content so it&#x27;s easy to see how well Vaero matched your brand voice</p><div class="spacer-32"></div><ul role="list" class="custom-list"><li class="custom-list-item"><span class="text-weight-semibold">Automatic Scoring</span><br/><span class="text-color-grey">Every piece of content includes quality metrics</span></li><li class="custom-list-item"><span class="text-weight-semibold">Comprehensive Analytics</span><br/><span class="text-color-grey">Measures 17 different aspects of brand voice</span></li><li class="custom-list-item"><span class="text-weight-semibold">Benchmark Comparisons</span><br/><span class="text-color-grey">Compare against industry standards and competitors</span></li></ul></div><div class="rive-container-tablet"><div class="spacer-64"></div><div class="w-embed"><div class="rive-animation-tablet"
+     data-rive-url="https://cdn.prod.website-files.com/685b819eff9131beb8ec9483/6870b39d3a1d769536988fba_f3%20mobile.riv"
+     data-rive-artboard="Feature 3 mobile"
+     data-rive-state-machine="State Machine 1">
+  <canvas style="width:100%;height:100%;" width="1160" height="720"></canvas>
+</div></div></div><div class="spacer-400 is-tablet-64"></div><div class="step"><h2><span>Passes all AI detectors (GPTZero, Turnitin)</span></h2><div class="spacer-16"></div><p class="text-size-18">Marked 100% human-generated by GPTZero, Turnitin, and other AI detectors even when it&#x27;s completely AI.</p><div class="spacer-32"></div><ul role="list" class="custom-list"><li class="custom-list-item"><span class="text-weight-semibold">100% Human Classification</span><br/><span class="text-color-grey">Consistently marked as human-written by all major detectors</span></li><li class="custom-list-item"><span class="text-weight-semibold">Does Not Sound Like AI</span><br/><span class="text-color-grey">Your custom trained model does not sound like any standard AI model</span></li><li class="custom-list-item"><span class="text-weight-semibold">Maintains Quality</span><br/><span class="text-color-grey">Content remains natural and high-quality while being undetectable</span></li></ul></div><div class="rive-container-tablet"><div class="spacer-64"></div><div class="w-embed"><div class="rive-animation-tablet"
+     data-rive-url="https://cdn.prod.website-files.com/685b819eff9131beb8ec9483/6870b39d37d447011167747f_f4%20mobile.riv"
+     data-rive-artboard="Feature4b mobile"
+     data-rive-state-machine="State Machine 1">
+  <canvas style="width:100%;height:100%;" width="1160" height="720"></canvas>
+</div></div></div><div class="spacer-400 is-tablet-64"></div><div class="step"><h2 class="text-color-blue"><span>API for deeper integration</span></h2><div class="spacer-16"></div><p class="text-size-18 text-color-grey">Option to use Vaero via API for deeper integration</p><div class="spacer-32"></div><ul role="list" class="custom-list"><li class="custom-list-item"><span class="text-weight-semibold">Instant Setup</span><br/><span class="text-color-grey">Start with just an API key - no infrastructure required</span></li><li class="custom-list-item"><span class="text-weight-semibold">Complete Workflow</span><br/><span class="text-color-grey">Upload, train, transform, and generate all via API</span></li><li class="custom-list-item"><span class="text-weight-semibold">RESTful Design</span><br/><span class="text-color-grey">Simple HTTP requests with JSON responses</span></li></ul></div><div class="rive-container-tablet"><div class="spacer-64"></div><div class="w-embed"><div class="rive-animation-tablet"
+     data-rive-url="https://cdn.prod.website-files.com/685b819eff9131beb8ec9483/6870b39d4208a7a24e3253b8_f5%20mobile.riv"
+     data-rive-artboard="feature 5 mobile"
+     data-rive-state-machine="State Machine 1">
+  <canvas style="width:100%;height:100%;" width="1160" height="1088"></canvas>
+</div></div></div></div><div class="rive-container"><div class="w-embed"><div class="rive-animation" 
+     data-rive-url="https://cdn.prod.website-files.com/685b819eff9131beb8ec9483/686e55be4f40a6170ec12756_f1vaero%20(1).riv"
+     data-rive-artboard="Feature 1"
+     data-rive-state-machine="State Machine 1">
+  <canvas style="width:100%;height:100%;" width="1160" height="900"></canvas>
+</div>
+
+<div class="rive-animation"
+     data-rive-url="https://cdn.prod.website-files.com/685b819eff9131beb8ec9483/686e5930bf848efbd30a725d_f22.riv"
+     data-rive-artboard="Feature 2"
+     data-cover-layout="true"
+     data-rive-state-machine="State Machine 1">
+  <canvas style="width:100%;height:100%; border: 1px solid #EDEEF1; border-radius: 12px;" width="1160" height="720"></canvas>
+</div>
+
+<div class="rive-animation"
+     data-rive-url="https://cdn.prod.website-files.com/685b819eff9131beb8ec9483/6863aadfe468094a58ccf20e_4aa11ffabbcfbacad112d6b66898eb2d_f3.riv"
+     data-rive-artboard="Feature3"
+     data-rive-state-machine="State Machine 1">
+  <canvas style="width:100%;height:100%;" width="1160" height="720"></canvas>
+</div>
+
+<div class="rive-animation"
+     data-rive-url="https://cdn.prod.website-files.com/685b819eff9131beb8ec9483/6863aadfdc9d824d435306d8_1b2d52248d66f303359ab2c28c4fbba1_f4.riv"
+     data-rive-artboard="Feature4b"
+     data-rive-state-machine="State Machine 1">
+  <canvas style="width:100%;height:100%;" width="1160" height="720"></canvas>
+</div>
+
+<div class="rive-animation"
+     data-rive-url="https://cdn.prod.website-files.com/685b819eff9131beb8ec9483/686e55193075607165752ebd_f5vaero.riv"
+     data-rive-artboard="feature5"
+     data-rive-state-machine="State Machine 1">
+  <canvas style="width:100%;height:100%;" width="1160" height="1088"></canvas>
+</div></div></div></div></div></section><section class="section-main sp-96-96 is-mobile-64-64 overflow-hidden"><div class="container-large"><div class="text-align-center text-color-grey">Backed by Leading Investors</div><div class="spacer-48"></div><div class="flexbox h-center-center gap-64"><img src="https://cdn.prod.website-files.com/685b819eff9131beb8ec9483/686f7e5e98a899b9de150ef7_Frame%201000004092.svg" loading="lazy" alt=""/><img src="https://cdn.prod.website-files.com/685b819eff9131beb8ec9483/686f7e5e58471b6e53287374_Frame%201000004095.svg" loading="lazy" alt=""/></div></div></section><section class="section-main sp-96-96"><div class="container-large"><div class="flexbox h-center-center gap-24 is-tablet-direction-wrap-up"><div class="max-width-456 flexbox h-center-center"><img src="https://cdn.prod.website-files.com/685b819eff9131beb8ec9483/686384c68c74d447a4f1a9d5_aicpa.png" loading="lazy" alt="" class="aicpa-logo"/></div><div><h2>Enterprise Security and Compliance</h2><div class="spacer-16"></div><div class="text-color-grey">We are SOC2 compliant. For more information, visit our security portal.</div></div></div></div></section></main><footer class="footer bg-color-grey"><section class="section-main sp-64-44"><div class="container-large padding-112 is-tablet-20"><div class="flexbox h-between-top gap-16 is-mobile-direction-vertical-center is-mobile-gap-32"><div class="max-width-320 order-1"><a href="/" aria-current="page" class="w-inline-block w--current"><img src="https://cdn.prod.website-files.com/685b819eff9131beb8ec9483/685bf559b5ec9d247acbbce9_vaero-logo.svg" loading="lazy" width="84" alt=""/></a><div class="spacer-24"></div><p class="text-color-grey">AI for content marketers to generate authentic, brand-consistent content with our advanced style transfer technology.</p></div><div class="order-3"><div class="text-weight-medium">Company</div><div class="spacer-24"></div><ul role="list" class="footer-list w-list-unstyled"><li class="footer-list-item"><a href="/" aria-current="page" class="footer-link w--current">Home</a></li><li class="footer-list-item"><a href="#" class="footer-link">About Us</a></li></ul></div><div class="max-width-full-mobile-landscape"><a data-wf--button--variant="base" href="/contact" class="button w-button">Get a demo</a></div></div><div class="spacer-64"></div><div class="legal-section"><div class="text-color-grey">© 2025 Vaero, Inc. All rights reserved.</div><div class="flexbox gap-16"><a href="/terms-of-service" class="footer-link-legal">Terms</a><a href="/privacy-policy" class="footer-link-legal">Privacy</a><a href="#" class="footer-link-legal">Cookies</a></div></div></div></section></footer><script src="https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js?site=685b819eff9131beb8ec9483" type="text/javascript" integrity="sha256-9/aliU8dGd2tb6OSsuzixeV4y/faTqgFtohetphbbj0=" crossorigin="anonymous"></script><script src="https://cdn.prod.website-files.com/685b819eff9131beb8ec9483/js/webflow.6782ad0f.1227a5bd8991f557.js" type="text/javascript" integrity="sha384-oVPxmYjydi4V0+GB4vBtthaB+S4CgJhqdev0Al2K9IhYW+ZD1h5IMgrVw4tr+AOy" crossorigin="anonymous"></script><script>
+const navbar = document.querySelector('.navbar');
+const openButton = document.querySelector('.menu-button');
+
+openButton.addEventListener('click', function() {
+    console.log('click');
+
+    if (navbar.classList.contains('navbar-blur')) {
+        navbar.classList.remove('navbar-blur');
+    } else {
+        setTimeout(function() {
+            navbar.classList.add('navbar-blur');
+        }, 100);
+    }
+});
+</script>
+
+<script>
+const menuButton = document.querySelector('.menu-button');
+const openIcon = document.querySelector('.menu-icon.open');
+const closeIcon = document.querySelector('.menu-icon.close');
+
+
+menuButton.addEventListener('click', function() {
+    if (openIcon.style.display !== 'none') {
+        openIcon.style.display = 'none';
+        closeIcon.style.display = 'block';
+    } 
+    else {
+        openIcon.style.display = 'block';
+        closeIcon.style.display = 'none';
+    }
+});
+</script>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const header = document.querySelector('.nav-section');
+  let lastScrollY = window.pageYOffset;
+
+  window.addEventListener('scroll', () => {
+    const currentScrollY = window.pageYOffset;
+
+    if (currentScrollY > lastScrollY && currentScrollY > 50) {
+      header.classList.add('hidden');
+    } else {
+      header.classList.remove('hidden');
+    }
+
+    lastScrollY = currentScrollY;
+  });
+});
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const testimonialSwiper = new Swiper('.testimonial-swipper', {
+    grabCursor: true,
+    speed: 300,
+    direction: 'vertical',
+    allowTouchMove: false,
+    slidesPerView: 3,
+    slidesPerGroup: 3,
+    spaceBetween: 40,
+    navigation: {
+      nextEl: '.slider-button-testimonial-tablet.next',
+      prevEl: '.slider-button-testimonial-tablet.prev',
+    },
+
+    breakpoints: {
+      992: {
+        slidesPerView: 3,
+        slidesPerGroup: 3,
+        spaceBetween: 40,
+        direction: 'horizontal',
+        navigation: {
+          nextEl: '.slider-button-testimonial.next',
+          prevEl: '.slider-button-testimonial.prev',
+        }
+      }
+    }
+  });
+});
+</script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const caseStudySwiper = new Swiper('.case-study-swiper', {
+    spaceBetween: 24,
+    grabCursor: true,
+    slidesPerView: 1,
+
+    navigation: {
+      nextEl: '.slider-button-tablet.next',
+      prevEl: '.slider-button-tablet.prev',
+    },
+
+    breakpoints: {
+      992: {  
+        navigation: {
+          nextEl: '.slider-button.next',
+          prevEl: '.slider-button.prev',
+        }
+      }
+    },
+  });
+});
+</script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const blogSwiper = new Swiper('.blog-swiper', {
+    spaceBetween: 24,
+    grabCursor: true,
+    slidesPerView: 'auto',
+    navigation: {
+      nextEl: '.slider-button-blog.next',
+      prevEl: '.slider-button-blog.prev',
+    },
+    breakpoints: {
+      1024: {
+        slidesPerView: 3,
+        spaceBetween: 32,
+        centeredSlides: false,
+        grabCursor: false
+      }
+    }
+  });
+});
+</script>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+ gsap.registerPlugin(ScrollTrigger);
+
+    const riveInstances = {};
+    gsap.set(
+      '.first .animation-logo, .first .animation-title, .first .animation-text, ' +
+        '.second .animation-logo, .second .animation-title, .second .animation-text',
+      { opacity: 0, display: 'none' }
+    );
+
+    const riveConfigs = {
+      first: {
+        url:
+          'https://cdn.prod.website-files.com/685b819eff9131beb8ec9483/688761112586cd31331f9acc_loading100ff.riv',
+        board: 'Loading100 Desktop',
+      },
+      second: {
+        url:
+          'https://cdn.prod.website-files.com/685b819eff9131beb8ec9483/6889dfcad2607ce95c138098_loading0.riv',
+        board: 'Loading0 Desktop',
+      },
+    };
+
+    function animateGroup(groupSelector, riveUrl, artboardName, onComplete) {
+      const texts = document.querySelectorAll(`${groupSelector} .animation-text`);
+      const isSecond = groupSelector.includes('second');
+
+   		const logoDelay  =  0.1;
+			const titleDelay =  0.3;
+			const textDelay  =  0.5;
+      
+      gsap.to(`${groupSelector} .animation-logo`, {
+        opacity: 1,
+        duration: 0.1,
+        delay: logoDelay,
+        display: 'inline-flex',
+      });
+      gsap.to(`${groupSelector} .animation-title`, {
+        opacity: 1,
+        duration: 0.1,
+        delay: titleDelay,
+        display: 'block',
+      });
+      gsap.to(`${groupSelector} .animation-text`, {
+        opacity: 1,
+        delay: textDelay,
+        duration: 0.1,
+        onStart: () => texts.forEach(el => (el.style.display = 'none')),
+        onComplete: () => {
+          typeText(texts, 0, () => {
+            if (onComplete) onComplete();
+          });
+        },
+      });
+    }
+
+    function typeText(texts, idx, done) {
+      const el = texts[idx];
+      const full = el.innerHTML;
+      el.innerHTML = '';
+      el.style.display = 'block';
+
+      let i = 0;
+      const interval = setInterval(() => {
+        el.innerHTML += full[i++];
+        if (i >= full.length) {
+          clearInterval(interval);
+          if (idx + 1 < texts.length) {
+            typeText(texts, idx + 1, done);
+          } else {
+            done();
+          }
+        }
+      }, 1);
+    }
+
+    function startRive(groupSelector, url, artboardName) {
+      const canvas = document.querySelector(`${groupSelector} .w-embed canvas`);
+      if (!canvas || riveInstances[groupSelector]) return;
+      riveInstances[groupSelector] = new rive.Rive({
+        src: url,
+        canvas,
+        artboard: artboardName,
+        stateMachines: 'State Machine 1',
+        fit: rive.Fit.none,
+        autoplay: true,
+        onError: e => console.error(e),
+      });
+    }
+
+    function highlightSequentially() {
+      const pairs = [
+        { left: 'quintessential fall favorite', right: 'classic fall beverage'},
+        { left: 'seasonal flavors', right: 'autumnal flavors'},
+        { left: 'rich blend', right: 'smooth combination'},
+        { left: 'signature pumpkin spice syrup',right: 'special pumpkin spice sauce'},
+        { left: 'warm, inviting aroma',right: 'fill your nose with cozy scents' },
+      ];
+      
+      
+    gsap.to('.animation-text', {
+    duration: 0.4, 
+    color: 'rgba(33, 34, 34, 0.4)',  
+    ease: 'power1.out', 
+  });
+
+      pairs.forEach((pair, idx) => {
+        setTimeout(() => {
+          highlightText('.first .animation-text',  pair.left,  'red');
+          highlightText('.second .animation-text', pair.right, 'green');
+        }, idx * 1200);
+      });
+    }
+
+  function highlightText(selector, phrase, color) {
+  document.querySelectorAll(selector).forEach(el => {
+    const regex = new RegExp(`(${phrase})`, 'g');
+    el.innerHTML = el.innerHTML.replace(
+      regex,
+      `<span class="highlighted">$1</span>`
+    );
+
+     el.querySelectorAll(".highlighted").forEach(span => {
+      gsap.to(span, { color: color, duration: 0.4, ease: "power1.out" });
+    });
+  });
+}
+
+    animateGroup(
+      '.first',
+      riveConfigs.first.url,
+      riveConfigs.first.board,
+      () => {
+        animateGroup(
+          '.second',
+          riveConfigs.second.url,
+          riveConfigs.second.board,
+          () => {
+            highlightSequentially();
+            const totalHighlightTime = 5 * 1200;
+            setTimeout(() => {
+              startRive('.first',  riveConfigs.first.url,  riveConfigs.first.board);
+              startRive('.second', riveConfigs.second.url, riveConfigs.second.board);
+            }, totalHighlightTime);
+          }
+        );
+      }
+    );
+
+  // --- MEDIA QUERY FLAGS ---
+  const isMobileOrTablet = window.matchMedia("(max-width: 991px)").matches;
+  const isDesktop        = window.matchMedia("(min-width: 992px)").matches;
+
+  // --- TABLET & MOBILE (≤ 991px) ---
+  if (isMobileOrTablet) {
+    document.querySelectorAll('.rive-container-tablet .rive-animation-tablet')
+      .forEach(el => {
+
+        gsap.set(el, { opacity: 1, display: 'block', pointerEvents: 'auto' });
+        const canvas = el.querySelector('canvas');
+        const { riveUrl, riveArtboard, riveStateMachine } = el.dataset;
+        let instance;
+        ScrollTrigger.create({
+          trigger: el,
+          start: 'top bottom',
+          onEnter: play,
+          onEnterBack: play
+        });
+        function play() {
+          if (!instance) {
+            instance = new rive.Rive({
+              src: riveUrl,
+              canvas,
+              artboard: riveArtboard,
+              stateMachines: [riveStateMachine],
+              autoplay: true
+            });
+          } else {
+            instance.reset({
+              stateMachines: [riveStateMachine],
+              autoplay: true
+            });
+          }
+        }
+      });
+  }
+
+  // --- DESKTOP (≥ 992px) ---
+  if (isDesktop) {
+    const steps = document.querySelectorAll('.step');
+    const riveEls = document.querySelectorAll('.rive-container .rive-animation');
+    const scrollRive = {};
+
+    gsap.set(riveEls, { opacity: 0, pointerEvents: 'none' });
+
+    function activate(i) {
+      riveEls.forEach((el, j) => {
+        const active = j === i;
+        gsap.to(el, {
+          opacity: active ? 1 : 0,
+          duration: 0.5,
+          ease: 'power1.inOut',
+          onStart: () => el.style.pointerEvents = active ? 'auto' : 'none'
+        });
+        if (active) {
+          const canvas = el.querySelector('canvas');
+          const { riveUrl, riveArtboard, riveStateMachine, coverLayout } = el.dataset;
+          const cfg = {
+            src:             riveUrl,
+            canvas:          canvas,
+            artboard:        riveArtboard,
+            stateMachines:  [riveStateMachine],
+            autoplay:        true
+          };
+          if (coverLayout === "true") {
+            cfg.layout = new rive.Layout({ fit: rive.Fit.Cover });
+          }
+          if (!scrollRive[i]) {
+            scrollRive[i] = new rive.Rive(cfg);
+          } else {
+            scrollRive[i].reset({
+              stateMachines: [riveStateMachine],
+              autoplay:       true
+            });
+          }
+        }
+      });
+    }
+
+    steps.forEach((step, idx) => {
+      ScrollTrigger.create({
+        trigger: step,
+        start: 'center center',
+        onEnter:    () => activate(idx),
+        onEnterBack:() => activate(idx)
+      });
+    });
+  }
+});
+</script>
+</body></html>
